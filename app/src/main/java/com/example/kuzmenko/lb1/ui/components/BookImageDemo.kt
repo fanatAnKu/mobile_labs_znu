@@ -28,8 +28,9 @@ import coil3.compose.AsyncImage
 import com.example.kuzmenko.lb1.R
 
 private const val NETWORK_COVER_URL =
-    "https://www.gutenberg.org/cache/epub/1342/pg1342.cover.medium.jpg"
-
+    "https://static.posters.cz/image/1300/214933.jpg"
+//
+//https://www.gutenberg.org/cache/epub/1342/pg1342.cover.medium.jpg
 @Composable
 fun BookImageDemo(
     modifier: Modifier = Modifier,
@@ -62,7 +63,7 @@ fun BookImageDemo(
             contentScale = ContentScale.Crop
         )
 
-        // 2. Галерея: кнопка завжди, зображення лише після вибору
+        // 2. з галереї
         Button(
             onClick = {
                 photoPickerLauncher.launch(
