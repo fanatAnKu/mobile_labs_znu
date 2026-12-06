@@ -16,6 +16,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.kuzmenko.lb1.model.Book
+import com.example.kuzmenko.lb1.ui.components.BackgroundWorkDemo
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -48,6 +49,7 @@ fun BookListScreen(
                 .fillMaxSize()
                 .padding(paddingValues = innerPadding)
         ) {
+            BackgroundWorkDemo(modifier = Modifier.fillMaxWidth())
             Button(
                 onClick = onRefresh,
                 enabled = !isLoading,
